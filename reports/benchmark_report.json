@@ -1,0 +1,22 @@
+{
+  "memory_agent": {
+    "avg_relevance": 1.0,
+    "avg_hit_rate": 1.0,
+    "avg_prompt_tokens": 1403.3,
+    "avg_reply_tokens": 218.9,
+    "pass_rate": 1.0
+  },
+  "baseline": {
+    "avg_relevance": 0.4,
+    "avg_hit_rate": 0.0,
+    "avg_prompt_tokens": 13.0,
+    "avg_reply_tokens": 15.7,
+    "pass_rate": 0.4
+  },
+  "cases": 10,
+  "provider": "openai",
+  "model": "gpt-5.4-mini",
+  "long_term_backend": "redis",
+  "semantic_backend": "chroma",
+  "orchestration": "langgraph"
+}

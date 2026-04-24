@@ -1,0 +1,389 @@
+[
+  {
+    "key": "i",
+    "value": "python and i was confused about async before",
+    "namespace": "preference",
+    "user_id": "demo-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:25:38.753302+00:00",
+    "expires_at": "2026-07-23T04:25:38.753302+00:00"
+  },
+  {
+    "key": "i",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:25:38.754301+00:00",
+    "expires_at": "2026-07-23T04:25:38.754301+00:00"
+  },
+  {
+    "key": "i",
+    "value": "for this lab?",
+    "namespace": "tooling",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:25:38.758303+00:00",
+    "expires_at": "2026-06-23T04:25:38.758303+00:00"
+  },
+  {
+    "key": "remember",
+    "value": "from the debugging episode?",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:25:38.768303+00:00",
+    "expires_at": "2026-05-24T04:25:38.768303+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:29:12.152547+00:00",
+    "expires_at": "2026-07-23T04:29:12.152547+00:00"
+  },
+  {
+    "key": "tooling",
+    "value": "for this lab?",
+    "namespace": "tooling",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:29:12.154547+00:00",
+    "expires_at": "2026-06-23T04:29:12.154547+00:00"
+  },
+  {
+    "key": "tooling",
+    "value": "for this lab?",
+    "namespace": "tooling",
+    "user_id": "demo-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:29:12.167550+00:00",
+    "expires_at": "2026-06-23T04:29:12.167550+00:00"
+  },
+  {
+    "key": "fact",
+    "value": "from the debugging episode?",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:29:12.168550+00:00",
+    "expires_at": "2026-05-24T04:29:12.168550+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:30:58.509053+00:00",
+    "expires_at": "2026-07-23T04:30:58.508053+00:00"
+  },
+  {
+    "key": "tooling",
+    "value": "for this lab?",
+    "namespace": "tooling",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:30:58.511051+00:00",
+    "expires_at": "2026-06-23T04:30:58.511051+00:00"
+  },
+  {
+    "key": "tooling",
+    "value": "for this lab?",
+    "namespace": "tooling",
+    "user_id": "demo-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:30:58.521049+00:00",
+    "expires_at": "2026-06-23T04:30:58.521049+00:00"
+  },
+  {
+    "key": "fact",
+    "value": "from the debugging episode?",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:30:58.522048+00:00",
+    "expires_at": "2026-05-24T04:30:58.522048+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:34:36.483945+00:00",
+    "expires_at": "2026-07-23T04:34:36.483945+00:00"
+  },
+  {
+    "key": "fact",
+    "value": "that for later",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:34:36.488943+00:00",
+    "expires_at": "2026-05-24T04:34:36.488943+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "concise answers",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:34:36.491944+00:00",
+    "expires_at": "2026-07-23T04:34:36.491944+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:34:36.523220+00:00",
+    "expires_at": "2026-07-23T04:34:36.523220+00:00"
+  },
+  {
+    "key": "fact",
+    "value": "from the debugging episode?",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:34:36.537221+00:00",
+    "expires_at": "2026-05-24T04:34:36.537221+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:34:36.539223+00:00",
+    "expires_at": "2026-07-23T04:34:36.539223+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:35:45.263143+00:00",
+    "expires_at": "2026-07-23T04:35:45.263143+00:00"
+  },
+  {
+    "key": "fact",
+    "value": "that for later",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:35:45.268139+00:00",
+    "expires_at": "2026-05-24T04:35:45.268139+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "concise answers",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:35:45.272114+00:00",
+    "expires_at": "2026-07-23T04:35:45.272114+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:35:45.321118+00:00",
+    "expires_at": "2026-07-23T04:35:45.321118+00:00"
+  },
+  {
+    "key": "fact",
+    "value": "from the debugging episode?",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:35:45.344113+00:00",
+    "expires_at": "2026-05-24T04:35:45.344113+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:35:45.347118+00:00",
+    "expires_at": "2026-07-23T04:35:45.347118+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "demo-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T04:36:28.430909+00:00",
+    "expires_at": "2026-07-23T04:36:28.430909+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:02:14.248226+00:00",
+    "expires_at": "2026-07-23T05:02:14.248226+00:00"
+  },
+  {
+    "key": "fact",
+    "value": "that for later",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:02:14.256226+00:00",
+    "expires_at": "2026-05-24T05:02:14.256226+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "concise answers",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:02:14.259226+00:00",
+    "expires_at": "2026-07-23T05:02:14.259226+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:02:14.322229+00:00",
+    "expires_at": "2026-07-23T05:02:14.322229+00:00"
+  },
+  {
+    "key": "fact",
+    "value": "from the debugging episode?",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:02:14.348233+00:00",
+    "expires_at": "2026-05-24T05:02:14.348233+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:02:14.351229+00:00",
+    "expires_at": "2026-07-23T05:02:14.351229+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:19:49.354601+00:00",
+    "expires_at": "2026-07-23T05:19:49.354601+00:00"
+  },
+  {
+    "key": "fact",
+    "value": "that for later",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:19:49.372795+00:00",
+    "expires_at": "2026-05-24T05:19:49.372795+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "concise answers",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:19:49.379796+00:00",
+    "expires_at": "2026-07-23T05:19:49.379796+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:19:49.510911+00:00",
+    "expires_at": "2026-07-23T05:19:49.510911+00:00"
+  },
+  {
+    "key": "fact",
+    "value": "from the debugging episode?",
+    "namespace": "fact",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:19:49.553941+00:00",
+    "expires_at": "2026-05-24T05:19:49.553941+00:00"
+  },
+  {
+    "key": "preference",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:19:49.561974+00:00",
+    "expires_at": "2026-07-23T05:19:49.561974+00:00"
+  },
+  {
+    "key": "preference:python",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user-s1",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:35:52.741641+00:00",
+    "expires_at": "2026-07-23T05:35:52.741641+00:00"
+  },
+  {
+    "key": "fact:that-for-later",
+    "value": "that for later",
+    "namespace": "fact",
+    "user_id": "benchmark-user-s1",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:35:52.761037+00:00",
+    "expires_at": "2026-05-24T05:35:52.761037+00:00"
+  },
+  {
+    "key": "allergy",
+    "value": "soy",
+    "namespace": "profile",
+    "user_id": "benchmark-user-s2",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:35:52.774672+00:00",
+    "expires_at": "2026-07-23T05:35:52.774672+00:00"
+  },
+  {
+    "key": "fact:for-me",
+    "value": "for me?",
+    "namespace": "fact",
+    "user_id": "benchmark-user-s2",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:35:52.779673+00:00",
+    "expires_at": "2026-05-24T05:35:52.779673+00:00"
+  },
+  {
+    "key": "fact:from-the-debugging-episode",
+    "value": "from the debugging episode?",
+    "namespace": "fact",
+    "user_id": "benchmark-user-s9",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:35:52.956138+00:00",
+    "expires_at": "2026-05-24T05:35:52.956138+00:00"
+  },
+  {
+    "key": "preference:python",
+    "value": "python",
+    "namespace": "preference",
+    "user_id": "benchmark-user-s10",
+    "source": "conversation",
+    "created_at": "2026-04-24T05:35:52.963655+00:00",
+    "expires_at": "2026-07-23T05:35:52.963655+00:00"
+  }
+]

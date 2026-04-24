@@ -1,0 +1,52 @@
+[
+  {
+    "doc_id": "async-101",
+    "title": "Python async and await",
+    "content": "Use async and await for cooperative concurrency. Do not block the event loop.",
+    "tags": [
+      "python",
+      "async",
+      "concurrency"
+    ]
+  },
+  {
+    "doc_id": "redis-ttl",
+    "title": "Redis TTL strategy",
+    "content": "Store long-term preferences with TTLs so stale data expires automatically.",
+    "tags": [
+      "redis",
+      "ttl",
+      "memory"
+    ]
+  },
+  {
+    "doc_id": "chroma-search",
+    "title": "Semantic retrieval",
+    "content": "Use embeddings and cosine similarity to fetch top-k relevant chunks from domain docs.",
+    "tags": [
+      "chroma",
+      "embeddings",
+      "retrieval"
+    ]
+  },
+  {
+    "doc_id": "langgraph-flow",
+    "title": "LangGraph memory routing",
+    "content": "Route query intents to short-term, long-term, episodic, or semantic memory before answering.",
+    "tags": [
+      "langgraph",
+      "router",
+      "agent"
+    ]
+  },
+  {
+    "doc_id": "debugging-loop",
+    "title": "Debugging workflow",
+    "content": "Record trajectory, outcome, and reflection after a failed attempt so the agent can learn.",
+    "tags": [
+      "episodic",
+      "debugging",
+      "reflection"
+    ]
+  }
+]
